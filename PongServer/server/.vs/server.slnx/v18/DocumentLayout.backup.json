@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GE2A27\\\u30C1\u30FC\u30E0\u5236\u4F5C\\PONG\\PongServer\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC20C41-E3E0-4B15-A3C7-CF03DE9C0535}|server.vcxproj|D:\\GE2A27\\\u30C1\u30FC\u30E0\u5236\u4F5C\\PONG\\PongServer\\server\\Server.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ADC20C41-E3E0-4B15-A3C7-CF03DE9C0535}|server.vcxproj|solutionrelative:Server.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Server.h",
+              "DocumentMoniker": "D:\\GE2A27\\\u30C1\u30FC\u30E0\u5236\u4F5C\\PONG\\PongServer\\server\\Server.h",
+              "RelativeDocumentMoniker": "Server.h",
+              "ToolTip": "D:\\GE2A27\\\u30C1\u30FC\u30E0\u5236\u4F5C\\PONG\\PongServer\\server\\Server.h",
+              "RelativeToolTip": "Server.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-09T01:05:33.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
