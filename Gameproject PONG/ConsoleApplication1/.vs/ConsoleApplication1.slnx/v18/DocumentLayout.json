@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GE2A26\\\u30CD\u30C3\u30C8\u30EF\u30FC\u30AF\u30D7\u30ED\u30B0\u30E9\u30DF\u30F3\u30B0\\PONG\\Gameproject PONG\\ConsoleApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A6CE80D-C635-4D6A-A84A-9E830F08D8FA}|ConsoleApplication1.vcxproj|D:\\GE2A26\\\u30CD\u30C3\u30C8\u30EF\u30FC\u30AF\u30D7\u30ED\u30B0\u30E9\u30DF\u30F3\u30B0\\PONG\\Gameproject PONG\\ConsoleApplication1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7A6CE80D-C635-4D6A-A84A-9E830F08D8FA}|ConsoleApplication1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\GE2A26\\\u30CD\u30C3\u30C8\u30EF\u30FC\u30AF\u30D7\u30ED\u30B0\u30E9\u30DF\u30F3\u30B0\\PONG\\Gameproject PONG\\ConsoleApplication1\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "D:\\GE2A26\\\u30CD\u30C3\u30C8\u30EF\u30FC\u30AF\u30D7\u30ED\u30B0\u30E9\u30DF\u30F3\u30B0\\PONG\\Gameproject PONG\\ConsoleApplication1\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-09T01:28:26.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
